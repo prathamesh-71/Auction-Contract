@@ -446,11 +446,9 @@ The core auction functionality was preserved while the development, testing, and
 
 ## 👨‍💻 Author
 
-**Hamadullah Khan**
+**Prathamesh Munde**
 
 Blockchain Developer focused on **Solidity, Ethereum, and Smart Contract Development**.
-
-GitHub: **Hamad-pk**
 
 ---
 
