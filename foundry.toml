@@ -1,0 +1,10 @@
+[profile.default]
+src = "src"
+out = "artifacts"
+libs = ["lib"]
+
+[invariant]
+runs = 100
+depth = 500
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
